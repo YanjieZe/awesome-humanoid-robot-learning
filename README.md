@@ -28,12 +28,25 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.01924), TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields, [website](https://jinxxo-j.github.io/TeamField/)
+- 🌟[arXiv 2026.12.01](https://arxiv.org/abs/2612.01696), PoolBot: A Humanoid Robot for Playing Complete Racks of Pool, [GitHub](https://github.com/Alice-in-oven/PoolBot)
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.01632), Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.01427), DQ-Flow: Depth-Supervised Query Flow Matching for Humanoid Whole-Body Loco-Manipulation
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.01123), DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41697), WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41658), RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation, [website](https://song-kun.github.io/RAPID/)
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41643), HoloMotion-2 Technical Report
 - [CoRL 2026.11](https://openreview.net/forum?id=93leGzRaPV), InfiniDanceRobot: A Streaming and Closed-Loop Music-driven Dance Generation for Humanoid Robot
 - [CoRL 2026.11](https://openreview.net/forum?id=qF26obIUEX), EVOLVE: Egocentric Vision-based Humanoid Loco-Manipulation via Demonstration Editing
 - [CoRL 2026.11](https://openreview.net/forum?id=wALhOwQWnx), Learning Functional Compliance in Whole-body Manipulation
+- [arXiv 2026.11.30](https://arxiv.org/abs/2611.41507), RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation
+- [arXiv 2026.11.30](https://arxiv.org/abs/2611.40646), Toward Robust, Contact-aware, and Autonomous Humanoid Loco-manipulation
+- [arXiv 2026.11.30](https://arxiv.org/abs/2611.40488), X-Box: Hierarchical Cross-Embodiment Boxing for Humanoid Robots, [website](https://sites.google.com/view/x-box-humanoid)
+- [arXiv 2026.11.30](https://arxiv.org/abs/2611.40248), Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking
+- [arXiv 2026.11.30](https://arxiv.org/abs/2612.00188), Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads
+- [arXiv 2026.11.29](https://arxiv.org/abs/2611.39976), HoloMotion-1.5: Training a 0.4B MoE Transformer for Humanoid Motion Tracking on 10,000+ Hours of Data within 100 GPU-Hours
+- [arXiv 2026.11.29](https://arxiv.org/abs/2611.39356), Intent-Aware Whole-Body Coordination for Human-Humanoid Collaborative Transport, [website](https://intent-aware-transport.github.io)
+- [arXiv 2026.11.28](https://arxiv.org/abs/2611.38630), FMP: Flow-Matching Motion Prior for Humanoid Control
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.37854), ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.37025), Predicting Body-Part Engagement for Humanoid Loco-Manipulation, [website](https://impel-humanoid.github.io/)
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.36906), PIVOT: Learning Cooperative Humanoid Loco-Manipulation in Confined Spaces
@@ -772,6 +785,11 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Locomotion
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.02168), Persistent Belief Filtering for Proprioceptive Humanoid Locomotion over Structured Terrain
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.01397), SOLE Searching: Simulated Foot Drops for Perceptive Humanoid Locomotion
+- [arXiv 2026.11.30](https://arxiv.org/abs/2611.41600), FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion
+- [arXiv 2026.11.30](https://arxiv.org/abs/2611.40277), TRAIL: Expert-Aligned and Terrain-Robust Imitation Learning for Humanoid Robots
+- [arXiv 2026.11.27](https://arxiv.org/abs/2611.38331), AnSER: Learning Ankle and Stepping Exploitation for Robust Humanoid Control based on Reduced-Order Representations
 - [arXiv 2026.11.26](https://arxiv.org/abs/2611.35752), Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model, [website](https://perceptive-sonic.github.io/)
 - [arXiv 2026.11.25](https://arxiv.org/abs/2611.34569), Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain, [website](https://fly-pigTH.github.io/wave_rider/)
 - [arXiv 2026.11.24](https://arxiv.org/abs/2611.33407), An Adversarial Multi-Agent Pursuit Game for Locomotor Agility Pretraining
@@ -1185,6 +1203,9 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [TRO 2017](https://ieeexplore.ieee.org/document/7827048), Proprioceptive actuator design in the MIT Cheetah: Impact mitigation and high‑bandwidth physical interaction for dynamic legged robots
 
 ## Simulation Benchmark
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.01678), LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation
+- [arXiv 2026.11.30](https://arxiv.org/abs/2611.41337), HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation
+- [arXiv 2026.11.30](https://arxiv.org/abs/2612.00551), Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.37700), RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation
 - [arXiv 2026.11.26](https://arxiv.org/abs/2611.35954), DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction
 - [arXiv 2026.11.19](https://arxiv.org/abs/2611.26565), PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity
@@ -1244,6 +1265,8 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - arXiv 2024.12, **Genesis**: A Generative and Universal Physics Engine for Robotics and Beyond, [code](https://github.com/Genesis-Embodied-AI/Genesis) / [website](https://genesis-embodied-ai.github.io/)
 
 ## Physics-Based Character Animation
+- [arXiv 2026.11.30](https://arxiv.org/abs/2611.41803), Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors
+- [arXiv 2026.11.30](https://arxiv.org/abs/2611.41517), Terrain-as-Mimic: Co-Optimization of Terrain and Policy for Multi-Contact Physics-Based Humanoid Motion Imitation
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.37012), Who and Where Am I? Embodied Cognition-Aware Humanoid Agents, [website](https://embodiedhuman.github.io/)
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.36883), VolMusCo: Learning Full-Body Motion Control with Volumetric Muscles, [website](https://inckieultra.github.io/VolMusCo-Project-Page/)
 - [arXiv 2026.11.24](https://arxiv.org/abs/2611.33460), Fast Muscle-Driven Whole-Body Motion Tracking with a Differentiable World Model, [website](https://muscle-supermimic.beanpow.top)
@@ -1338,6 +1361,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 - [SIGGRAPH 2010](https://dl.acm.org/doi/abs/10.1145/1833349.1778770?casa_token=j3esx-hx0GAAAAAA:OvRU6YYrNo2ZP9IyXGVDryWJqHmvU-oVhnzog8RFKKySQJjganzaAmHff6CQ4a0qzfJZu-J6Buf4Ug), Spatial relationship preserving character motion adaptation
 ## Human Motion Analysis and Synthesis
+- [arXiv 2026.11.29](https://arxiv.org/abs/2611.39480), Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.36812), InterRole: Late-Binding Interaction Evidence for Participant-Grounded Two-Person Motion Understanding
 - [arXiv 2026.11.25](https://arxiv.org/abs/2611.34519), AGLR: Attribute-Guided Latent Refinement for Fine-Grained Humanoid Motion Generation and Editing
 - 🌟[arXiv 2026.11.23](https://arxiv.org/abs/2611.29897), Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control, [website](https://aigeeksgroup.github.io/MotionMamba2.0), [code](https://github.com/AIGeeksGroup/MotionMamba2.0)
