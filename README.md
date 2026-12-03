@@ -28,6 +28,10 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.03948), EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands, [website](https://rcl-robotics.github.io/emr-project/)
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.03794), Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.03218), Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.03087), Safety-Conditioned Motion Tracking for Humanoid Robots, [website](https://amazon-far.github.io/safe_motion_tracking)
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01924), TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields, [website](https://jinxxo-j.github.io/TeamField/)
 - 🌟[arXiv 2026.12.01](https://arxiv.org/abs/2612.01696), PoolBot: A Humanoid Robot for Playing Complete Racks of Pool, [GitHub](https://github.com/Alice-in-oven/PoolBot)
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01632), Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data
@@ -1035,6 +1039,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [2024.10](https://openreview.net/forum?id=wH7Wv0nAm8), Bi-Level Motion Imitation for Humanoid Robots, [website](https://sites.google.com/view/bmi-corl2024)
 
 ## Navigation
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.02952), ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.37799), Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots
 - [arXiv 2026.11.26](https://arxiv.org/abs/2611.36684), Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability
 - [arXiv 2026.11.20](https://arxiv.org/abs/2611.27939), What Must a Model Tell a Planner? Outcome Interfaces for Risk-Aware Planning After Robot Damage
@@ -1105,6 +1110,8 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Sim-to-Real
+- 🌟[arXiv 2026.12.02](https://arxiv.org/abs/2612.03747), What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid, [code](https://github.com/menloresearch/cyclotron)
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.03074), SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain
 - [arXiv 2026.11.23](https://arxiv.org/abs/2611.30784), Beyond Domain Randomization: Real-World Policy Adaptation in Learned Dynamics for Legged Robots
 - [arXiv 2026.11.14](https://arxiv.org/abs/2611.19616), Towards Probabilistically Safe Reinforcement Learning: Theory and Deployment on Humanoid and Aerial Robots
 - [arXiv 2026.11.11](https://arxiv.org/abs/2611.15524), Reading the Table: Sim-to-Real Game State Detection for the Chef's Hat Card Game
@@ -1134,6 +1141,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2019.01](https://arxiv.org/abs/1901.08652), Learning Agile and Dynamic Motor Skills for Legged Robots
 
 ## Hardware Design
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.03166), State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.37099), Control of a Biomimetic Robotic Finger Using Antagonistic Twisted and Coiled Polymer Actuators: Simulation and Experimental Validation
 - [arXiv 2026.11.23](https://arxiv.org/abs/2611.29868), Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education, [website](https://arcadian-humanoid.github.io/)
 - [arXiv 2026.11.18](https://arxiv.org/abs/2611.24279), QDD-MM: A Simple and Compact Open-Source Muscle Module with Quasi-Direct-Drive Motor for Tendon-driven Robots, [code](https://github.com/haraduka/qddmm)
