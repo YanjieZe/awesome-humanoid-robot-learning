@@ -28,6 +28,13 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.06159), RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model, [website](https://Robo-Mo.github.io)
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.05833), ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.05666), Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.05318), Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.05191), MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.04361), EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying, [website](https://chloeqxq.github.io/egoco/)
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.04358), SomaWAM: Learning How the Body Meets the World, [website](https://wang-yinxi.github.io/SomaWAM/)
 - [arXiv 2026.12.02](https://arxiv.org/abs/2612.03948), EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands, [website](https://rcl-robotics.github.io/emr-project/)
 - [arXiv 2026.12.02](https://arxiv.org/abs/2612.03794), Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control
 - [arXiv 2026.12.02](https://arxiv.org/abs/2612.03218), Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation
@@ -1211,6 +1218,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [TRO 2017](https://ieeexplore.ieee.org/document/7827048), Proprioceptive actuator design in the MIT Cheetah: Impact mitigation and high‑bandwidth physical interaction for dynamic legged robots
 
 ## Simulation Benchmark
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.05026), HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions, [website](https://scholarchoi-yjchoi.github.io/HuGEM/)
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01678), LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41337), HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation
 - [arXiv 2026.11.30](https://arxiv.org/abs/2612.00551), Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot
