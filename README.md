@@ -32,6 +32,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.05833), ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.05666), Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.05318), Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.05294), Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Whole-Body Tracking via Dual-Space Jacobian Transformers, [website](https://zero-tracker.github.io/)
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.05191), MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions
 - [arXiv 2026.12.02](https://arxiv.org/abs/2612.04361), EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying, [website](https://chloeqxq.github.io/egoco/)
 - [arXiv 2026.12.02](https://arxiv.org/abs/2612.04358), SomaWAM: Learning How the Body Meets the World, [website](https://wang-yinxi.github.io/SomaWAM/)
@@ -44,6 +45,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01632), Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01427), DQ-Flow: Depth-Supervised Query Flow Matching for Humanoid Whole-Body Loco-Manipulation
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01123), DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.00607), Perceptive whole-body loco-manipulation in the wild
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41697), WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41658), RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation, [website](https://song-kun.github.io/RAPID/)
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41643), HoloMotion-2 Technical Report
@@ -731,6 +733,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 ## Teleoperation
 - [CoRL 2026.11](https://openreview.net/forum?id=u2dtQWAFQo), CA-GMT: Contact-Aware Low-Rank Adaptation of Motion Tracking for Whole-Body Teleoperation
+- [arXiv 2026.11.30](https://arxiv.org/abs/2612.00389), iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation, [website](https://camada-utfsm.github.io/icub-lerobot/)
 - [arXiv 2026.11.15](https://arxiv.org/abs/2611.19998), MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams, [website](https://movicproject.github.io/)
 - [arXiv 2026.10](https://arxiv.org/abs/2610.29903), HuMiT: Low-Latency Whole-Body Humanoid Teleoperation via Compact Reference Tracking, [website](https://xiaohu-art.github.io/Track/)
 - [arXiv 2026.10](https://arxiv.org/abs/2610.24257), Evaluating Lightweight Contact Feedback in Dual-Operator Collaborative Humanoid Teleoperation, [website](https://xrt-teleop.github.io)
@@ -796,6 +799,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Locomotion
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.06111), StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.02168), Persistent Belief Filtering for Proprioceptive Humanoid Locomotion over Structured Terrain
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01397), SOLE Searching: Simulated Foot Drops for Perceptive Humanoid Locomotion
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41600), FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion
@@ -1046,6 +1050,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [2024.10](https://openreview.net/forum?id=wH7Wv0nAm8), Bi-Level Motion Imitation for Humanoid Robots, [website](https://sites.google.com/view/bmi-corl2024)
 
 ## Navigation
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.06297), RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos, [website](https://research.nvidia.com/labs/amri/projects/RoboLINE)
 - [arXiv 2026.12.02](https://arxiv.org/abs/2612.02952), ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.37799), Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots
 - [arXiv 2026.11.26](https://arxiv.org/abs/2611.36684), Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability
