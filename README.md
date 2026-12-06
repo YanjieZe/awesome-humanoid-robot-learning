@@ -45,6 +45,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01632), Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01427), DQ-Flow: Depth-Supervised Query Flow Matching for Humanoid Whole-Body Loco-Manipulation
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01123), DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.00657), Reciprocal World-Action Pretraining for Action-Only Control Across Embodiments
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.00607), Perceptive whole-body loco-manipulation in the wild
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41697), WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41658), RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation, [website](https://song-kun.github.io/RAPID/)
@@ -58,7 +59,9 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.40248), Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking
 - [arXiv 2026.11.30](https://arxiv.org/abs/2612.00188), Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads
 - [arXiv 2026.11.29](https://arxiv.org/abs/2611.39976), HoloMotion-1.5: Training a 0.4B MoE Transformer for Humanoid Motion Tracking on 10,000+ Hours of Data within 100 GPU-Hours
+- [arXiv 2026.11.29](https://arxiv.org/abs/2611.39503), ∇PO: Ultra-Efficient Policy Optimization Through Environment Gradients, [website](https://sailab.ai/nablapo/)
 - [arXiv 2026.11.29](https://arxiv.org/abs/2611.39356), Intent-Aware Whole-Body Coordination for Human-Humanoid Collaborative Transport, [website](https://intent-aware-transport.github.io)
+- [arXiv 2026.11.29](https://arxiv.org/abs/2611.39194), ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video, [website](https://atlas-humanoid.github.io)
 - [arXiv 2026.11.28](https://arxiv.org/abs/2611.38630), FMP: Flow-Matching Motion Prior for Humanoid Control
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.37854), ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.37025), Predicting Body-Part Engagement for Humanoid Loco-Manipulation, [website](https://impel-humanoid.github.io/)
@@ -617,6 +620,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [2024.08](https://la.disneyresearch.com/publication/vmp-versatile-motion-priors-for-robustly-tracking-motion-on-physical-characters/), VMP: Versatile Motion Priors for Robustly Tracking Motion on Physical Characters, [website](https://la.disneyresearch.com/publication/vmp-versatile-motion-priors-for-robustly-tracking-motion-on-physical-characters/)
 - [2024.07](https://la.disneyresearch.com/publication/robot-motion-diffusion-model-motion-generation-for-robotic-characters/), Robot Motion Diffusion Model: Motion Generation for Robotic Characters,
 ## Manipulation
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.06032), Autonomous Archery with a Humanoid Robot, [website](https://events.avisengine.com/conferences/summit26)
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41634), SkilledVLA: Integrating Classical Skills into Vision-Language-Action Models, [website](https://rumilog.github.io/skilledvla/)
 - [arXiv 2026.11.25](https://arxiv.org/abs/2611.34884), FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation, [code](https://github.com/zyjOrz/FineDex)
 - [arXiv 2026.11.25](https://arxiv.org/abs/2611.34675), RoboEvo²: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution
@@ -800,8 +804,11 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 ## Locomotion
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.06111), StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.04716), AEGIS: Almost Surely Safe Offline Reinforcement Learning
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.03153), BOLT: Behavior Mode Learning Without Retraining Controllers for Heterogeneous Robots in Highly Unstructured Environments, [website](https://autonavbot.github.io/BOLT/)
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.02168), Persistent Belief Filtering for Proprioceptive Humanoid Locomotion over Structured Terrain
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01397), SOLE Searching: Simulated Foot Drops for Perceptive Humanoid Locomotion
+- [arXiv 2026.11.30](https://arxiv.org/abs/2611.41771), Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model, [website](https://github.com/leggedrobotics/terrain-grounded-imagination)
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41600), FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.40277), TRAIL: Expert-Aligned and Terrain-Robust Imitation Learning for Humanoid Robots
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.38331), AnSER: Learning Ankle and Stepping Exploitation for Robust Humanoid Control based on Reduced-Order Representations
@@ -1052,6 +1059,8 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ## Navigation
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.06297), RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos, [website](https://research.nvidia.com/labs/amri/projects/RoboLINE)
 - [arXiv 2026.12.02](https://arxiv.org/abs/2612.02952), ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems
+- [arXiv 2026.11.29](https://arxiv.org/abs/2611.39991), Language-Guided Hierarchical Locomotion for Small-Scale Bipedal Robots: From Reinforcement Learning to Voice-Controlled Maze Navigation
+- [arXiv 2026.11.29](https://arxiv.org/abs/2611.39655), EmbodiedBrain: 3D Visual Harness for Embodied Agents, [website](https://aim-uofa.github.io/EmbodiedBrain/)
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.37799), Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots
 - [arXiv 2026.11.26](https://arxiv.org/abs/2611.36684), Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability
 - [arXiv 2026.11.20](https://arxiv.org/abs/2611.27939), What Must a Model Tell a Planner? Outcome Interfaces for Risk-Aware Planning After Robot Damage
@@ -1224,7 +1233,9 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 ## Simulation Benchmark
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.05026), HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions, [website](https://scholarchoi-yjchoi.github.io/HuGEM/)
+- [arXiv 2026.12.02](https://arxiv.org/abs/2612.03019), RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos, [website](https://jiayi-wu-leo.github.io/robotzero/)
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01678), LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.01475), PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution, [website](https://matraix-ai.github.io/PersonaRobotBench-website/)
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41337), HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation
 - [arXiv 2026.11.30](https://arxiv.org/abs/2612.00551), Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.37700), RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation
@@ -1286,8 +1297,11 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - arXiv 2024.12, **Genesis**: A Generative and Universal Physics Engine for Robotics and Beyond, [code](https://github.com/Genesis-Embodied-AI/Genesis) / [website](https://genesis-embodied-ai.github.io/)
 
 ## Physics-Based Character Animation
+- [arXiv 2026.12.01](https://arxiv.org/abs/2612.01350), Reinforcement Learning for Diverse Motion Tracking in Musculoskeletal Simulation with Biased Sampling
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41803), Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors
 - [arXiv 2026.11.30](https://arxiv.org/abs/2611.41517), Terrain-as-Mimic: Co-Optimization of Terrain and Policy for Multi-Contact Physics-Based Humanoid Motion Imitation
+- [arXiv 2026.11.30](https://arxiv.org/abs/2611.40448), Myodyssey: A Muscle-Driven Motion Generalist Trained through a Differentiable Musculoskeletal World Model, [website](https://fitz-yuan.github.io/Myodyssey/)
+- [arXiv 2026.11.30](https://arxiv.org/abs/2612.00517), AdjointMimic: Hybrid Physics-Neural Adjoints for Generalizable Musculoskeletal Motion Imitation
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.37012), Who and Where Am I? Embodied Cognition-Aware Humanoid Agents, [website](https://embodiedhuman.github.io/)
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.36883), VolMusCo: Learning Full-Body Motion Control with Volumetric Muscles, [website](https://inckieultra.github.io/VolMusCo-Project-Page/)
 - [arXiv 2026.11.24](https://arxiv.org/abs/2611.33460), Fast Muscle-Driven Whole-Body Motion Tracking with a Differentiable World Model, [website](https://muscle-supermimic.beanpow.top)
@@ -1383,6 +1397,9 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [SIGGRAPH 2010](https://dl.acm.org/doi/abs/10.1145/1833349.1778770?casa_token=j3esx-hx0GAAAAAA:OvRU6YYrNo2ZP9IyXGVDryWJqHmvU-oVhnzog8RFKKySQJjganzaAmHff6CQ4a0qzfJZu-J6Buf4Ug), Spatial relationship preserving character motion adaptation
 ## Human Motion Analysis and Synthesis
 - [arXiv 2026.11.29](https://arxiv.org/abs/2611.39480), Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids
+- [arXiv 2026.11.28](https://arxiv.org/abs/2611.38824), InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving
+- [arXiv 2026.11.28](https://arxiv.org/abs/2611.38651), ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment
+- [arXiv 2026.11.28](https://arxiv.org/abs/2611.38624), GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding
 - [arXiv 2026.11.27](https://arxiv.org/abs/2611.36812), InterRole: Late-Binding Interaction Evidence for Participant-Grounded Two-Person Motion Understanding
 - [arXiv 2026.11.25](https://arxiv.org/abs/2611.34519), AGLR: Attribute-Guided Latent Refinement for Fine-Grained Humanoid Motion Generation and Editing
 - 🌟[arXiv 2026.11.23](https://arxiv.org/abs/2611.29897), Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control, [website](https://aigeeksgroup.github.io/MotionMamba2.0), [code](https://github.com/AIGeeksGroup/MotionMamba2.0)
