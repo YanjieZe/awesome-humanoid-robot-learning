@@ -28,6 +28,9 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12.04](https://arxiv.org/abs/2612.07435), AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction, [website](https://agenthoi.github.io/)
+- [arXiv 2026.12.04](https://arxiv.org/abs/2612.06980), AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments
+- [arXiv 2026.12.03](https://arxiv.org/abs/2612.06431), Ψ₀.₁: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.06159), RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model, [website](https://Robo-Mo.github.io)
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.05833), ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.05666), Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors
@@ -803,6 +806,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Locomotion
+- [arXiv 2026.12.04](https://arxiv.org/abs/2612.07133), Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.06111), StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion
 - [arXiv 2026.12.02](https://arxiv.org/abs/2612.04716), AEGIS: Almost Surely Safe Offline Reinforcement Learning
 - [arXiv 2026.12.02](https://arxiv.org/abs/2612.03153), BOLT: Behavior Mode Learning Without Retraining Controllers for Heterogeneous Robots in Highly Unstructured Environments, [website](https://autonavbot.github.io/BOLT/)
