@@ -28,6 +28,11 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12.10](https://arxiv.org/abs/2612.17317), CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids, [website](https://canonmimic.github.io)
+- [arXiv 2026.12.10](https://arxiv.org/abs/2612.16392), TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback
+- [arXiv 2026.12.10](https://arxiv.org/abs/2612.16207), Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation, [website](https://nangongyeee.github.io/Emelia/)
+- [arXiv 2026.12.10](https://arxiv.org/abs/2612.16075), OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation
+- [arXiv 2026.12.10](https://arxiv.org/abs/2612.16041), BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy
 - [arXiv 2026.12.08](https://arxiv.org/abs/2612.13867), Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies
 - [arXiv 2026.12.08](https://arxiv.org/abs/2612.13359), WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos
 - [arXiv 2026.12.08](https://arxiv.org/abs/2612.12968), Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search
@@ -816,6 +821,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Locomotion
+- [arXiv 2026.12.10](https://arxiv.org/abs/2612.16671), BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion
 - [arXiv 2026.12.09](https://arxiv.org/abs/2612.14151), From a Rider's Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel, [website](https://aliarb.github.io/humanoid-ride/)
 - [arXiv 2026.12.04](https://arxiv.org/abs/2612.07133), Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour
 - [arXiv 2026.12.03](https://arxiv.org/abs/2612.06111), StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion
