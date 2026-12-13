@@ -4,12 +4,20 @@
 
 Feel free to pull a request for new papers/codes about humanoid robot learning.
 
-![Word Cloud](assets/wordcloud.png)
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/paper_growth_dark.png">
-  <img alt="Paper growth: total papers in the list and new papers per month" src="assets/paper_growth.png">
+  <img alt="Cumulative publications and monthly counts with a three-month trailing average" src="assets/paper_growth.png">
 </picture>
+
+<details>
+<summary>Explore recurring words in paper titles</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wordcloud_dark.png">
+  <img alt="Frequent words in humanoid robot learning titles" src="assets/wordcloud.png">
+</picture>
+
+</details>
 
 - [Awesome-Humanoid-Robot-Learning    ](#awesome-humanoid-robot-learning----)
   - [Loco-Manipulation and Whole-Body-Control](#loco-manipulation-and-whole-body-control)

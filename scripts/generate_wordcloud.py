@@ -10,10 +10,9 @@ import re
 from collections import Counter
 from pathlib import Path
 
+from PIL import ImageOps
 from wordcloud import WordCloud
-import matplotlib
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
+from matplotlib import font_manager
 
 
 # Project root (one level up from scripts/)
@@ -39,12 +38,13 @@ STOP_WORDS = {
     "for", "via", "based", "using", "towards", "toward", "without", "beyond",
     "across", "against", "within", "whether", "approach", "approaches",
     "method", "methods", "framework", "model", "models", "system", "systems",
+    "humanoid", "humanoids", "robot", "robots", "learning",
     "novel", "simple", "efficient", "effective",
 }
 
 # Regex to match paper entries: - [venue](url), Title...
 ENTRY_RE = re.compile(
-    r"^- \[.*?\]\(.*?\),\s*"       # - [venue](url),
+    r"^- 🌟?\[.*?\]\(.*?\),\s*"       # - [venue](url),
     r"(?:🌟\s*)?"                    # optional star prefix
     r"(.+?)$",                       # capture the title (rest of line before optional ,  [website])
     re.MULTILINE,
@@ -87,25 +87,20 @@ def print_frequency_table(counter: Counter, top_n: int = 40) -> None:
 
 def generate_wordcloud(counter: Counter, output_path: Path) -> None:
     """Generate and save a word cloud PNG."""
+    colors = ("#152f39", "#00786f", "#276373", "#51666e", "#397d79")
     wc = WordCloud(
-        width=1600,
-        height=800,
-        background_color="white",
-        colormap="viridis",
-        max_words=150,
-        min_font_size=10,
-        prefer_horizontal=0.7,
-        relative_scaling=0.5,
+        width=1680, height=500, margin=18, background_color="white",
+        font_path=font_manager.findfont("DejaVu Sans"), random_state=42,
+        max_words=38, min_font_size=24, prefer_horizontal=1, relative_scaling=.45,
     )
     wc.generate_from_frequencies(counter)
-
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    fig, ax = plt.subplots(figsize=(16, 8))
-    ax.imshow(wc, interpolation="bilinear")
-    ax.axis("off")
-    fig.savefig(output_path, dpi=150, bbox_inches="tight", pad_inches=0.1)
-    plt.close(fig)
-    print(f"\nWord cloud saved to: {output_path}")
+    for dark in (False, True):
+        palette = ("#edf5f6", "#5dd5c1", "#9ac9df", "#a6bdc5", "#81bcb8") if dark else colors
+        wc.background_color = "#101a21" if dark else "#f7f9f9"
+        wc.recolor(color_func=lambda word, **kw: palette[sum(map(ord, word)) % len(palette)])
+        image = ImageOps.expand(wc.to_image(), border=(60, 40), fill=wc.background_color)
+        image.save(output_path.with_name("wordcloud_dark.png") if dark else output_path)
 
 
 def main() -> None:

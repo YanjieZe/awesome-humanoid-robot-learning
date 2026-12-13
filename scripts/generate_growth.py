@@ -13,13 +13,14 @@ year-only entries count as June of that year. Entries with no date are left out.
 
 import re
 from collections import Counter
-from datetime import date
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-import matplotlib.dates as mdates
+from matplotlib.ticker import MaxNLocator, StrMethodFormatter
 
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
@@ -32,10 +33,10 @@ YEAR_RE = re.compile(r"\b((?:19|20)\d{2})\b")
 URL_RE = re.compile(r"\]\((\S+?)\)")
 
 THEMES = {
-    "light": {"surface": "#fcfcfb", "ink": "#0b0b0b", "ink2": "#52514e",
-              "grid": "#e6e5e0", "series": "#2a78d6"},
-    "dark": {"surface": "#1a1a19", "ink": "#ffffff", "ink2": "#c3c2b7",
-             "grid": "#34332f", "series": "#3987e5"},
+    "light": {"surface": "#f7f9f9", "ink": "#152f39", "muted": "#51666e",
+              "grid": "#dce5e6", "line": "#00786f", "bar": "#85c9be", "partial": "#ad491e"},
+    "dark": {"surface": "#101a21", "ink": "#edf5f6", "muted": "#a6bdc5",
+             "grid": "#293b45", "line": "#5dd5c1", "bar": "#307e78", "partial": "#ffac73"},
 }
 
 
@@ -79,7 +80,7 @@ def months_between(a, b):
 
 def plot(counts, theme, path):
     t = THEMES[theme]
-    today = date.today()
+    today = datetime.now(ZoneInfo("Asia/Shanghai")).date()
     months = list(months_between(START, (today.year, today.month)))
     xs = [date(y, m, 15) for y, m in months]
     new = [counts.get(ym, 0) for ym in months]
@@ -89,50 +90,46 @@ def plot(counts, theme, path):
         total += n
         cum.append(total)
 
-    plt.rcParams.update({"font.size": 10, "text.color": t["ink"],
-                         "axes.labelcolor": t["ink2"], "xtick.color": t["ink2"],
-                         "ytick.color": t["ink2"]})
-    fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(10, 5.6), sharex=True, dpi=200,
-                                   gridspec_kw={"height_ratios": [3, 2], "hspace": 0.28})
+    # Only complete months belong in the trailing average.
+    avg = [sum(new[i-2:i+1]) / 3 for i in range(2, len(new)-1)]
+    fig, (top, bottom) = plt.subplots(2, 1, figsize=(10, 5.9), sharex=True, dpi=200)
+    fig.subplots_adjust(left=.089, right=.968, top=.84, bottom=.16, hspace=.68)
     fig.patch.set_facecolor(t["surface"])
-
-    for ax in (ax1, ax2):
+    for ax in (top, bottom):
         ax.set_facecolor(t["surface"])
-        ax.grid(axis="y", color=t["grid"], linewidth=0.8)
         ax.set_axisbelow(True)
-        for side in ("top", "right", "left"):
-            ax.spines[side].set_visible(False)
-        ax.spines["bottom"].set_color(t["grid"])
-        ax.tick_params(length=0)
+        ax.grid(axis="y", color=t["grid"], linewidth=.8)
+        ax.spines[:].set_visible(False)
+        ax.tick_params(length=0, colors=t["muted"], labelsize=10, pad=6)
+        ax.yaxis.set_major_locator(MaxNLocator(nbins=4, integer=True))
+        ax.yaxis.set_major_formatter(StrMethodFormatter("{x:,.0f}"))
+    top.set_xlim(date(*START, 1), date(today.year + (today.month == 12), today.month % 12 + 1, 1))
+    top.set_ylim(0, max(1, cum[-1]) * 1.09)
+    top.plot(xs, cum, color=t["line"], linewidth=2.8, solid_capstyle="round")
+    top.fill_between(xs, cum, color=t["line"], alpha=.09, linewidth=0)
+    top.plot(xs[-1], cum[-1], "o", color=t["line"], markersize=7)
+    fig.text(.034, .915, "Cumulative publications", size=18, weight="bold", color=t["ink"])
+    fig.text(.966, .915, f"{cum[-1]:,} dated papers", size=14, ha="right",
+             weight="bold", color=t["line"])
 
-    # Cumulative total
-    ax1.plot(xs, cum, color=t["series"], linewidth=2, solid_capstyle="round")
-    ax1.fill_between(xs, cum, color=t["series"], alpha=0.10, linewidth=0)
-    ax1.plot(xs[-1], cum[-1], "o", color=t["series"], markersize=6,
-             markeredgecolor=t["surface"], markeredgewidth=2)
-    ax1.annotate(f"{cum[-1]:,}", (xs[-1], cum[-1]), xytext=(-8, 6),
-                 textcoords="offset points", ha="right", va="bottom",
-                 color=t["ink"], fontweight="semibold", fontsize=11)
-    ax1.set_ylim(0, cum[-1] * 1.15)
-    ax1.set_title("Total papers in the list", loc="left", color=t["ink"],
-                  fontsize=11, fontweight="semibold")
-
-    # New papers per month; the current month is still filling up
-    bars = ax2.bar(xs, new, width=22, color=t["series"], linewidth=0)
-    bars[-1].set_alpha(0.4)
+    fig.text(.034, .497, "Papers per month", size=15, weight="bold", color=t["ink"])
+    bars = bottom.bar(xs, new, width=21, color=t["bar"], linewidth=0)
+    bars[-1].set_color(t["partial"])
+    bottom.set_ylim(0, max(1, max(new)) * 1.16)
+    bottom.plot(xs[2:-1], avg, color=t["line"], linewidth=2.5, label="3-month trailing average")
+    bottom.plot(xs[-2], avg[-1], "o", color=t["line"], markersize=6)
+    bottom.legend(loc="center right", bbox_to_anchor=(.976, .51), bbox_transform=fig.transFigure,
+                  frameon=False, labelcolor=t["muted"], fontsize=11)
     peak = max(range(len(new) - 1), key=new.__getitem__)
-    ax2.annotate(str(new[peak]), (xs[peak], new[peak]), xytext=(0, 3),
-                 textcoords="offset points", ha="center", va="bottom",
-                 color=t["ink2"], fontsize=9)
-    ax2.set_title("New papers per month (latest month is partial)", loc="left",
-                  color=t["ink"], fontsize=11, fontweight="semibold")
-    ax2.xaxis.set_major_locator(mdates.MonthLocator(bymonth=(1, 7)))
-    ax2.xaxis.set_major_formatter(mdates.DateFormatter("%Y.%m"))
-    ax2.set_xlim(date(*START, 1), date(today.year + (today.month == 12), today.month % 12 + 1, 1))
-
-    fig.text(0.125, 0.015, f"Papers dated before {START[0]}.{START[1]:02d} are counted in the "
-             f"starting total. Updated {today:%Y-%m-%d}.", color=t["ink2"], fontsize=8)
-    fig.savefig(path, facecolor=t["surface"], bbox_inches="tight", pad_inches=0.25)
+    bottom.annotate(str(new[peak]), (xs[peak], new[peak]), xytext=(0, 5),
+                    textcoords="offset points", ha="center", color=t["ink"], weight="bold")
+    ticks = [d for d in xs if d.month in (1, 7)]
+    bottom.set_xticks(ticks, [d.strftime("%b %Y") for d in ticks])
+    fig.text(.034, .045, f"Includes earlier papers in the starting total  ·  {today:%d %b %Y}",
+             size=10, color=t["muted"])
+    fig.text(.966, .045, f"{today:%b %Y} is partial  ·  {new[-1]} papers", ha="right",
+             size=10, weight="bold", color=t["partial"])
+    fig.savefig(path, facecolor=t["surface"])
     plt.close(fig)
 
 
