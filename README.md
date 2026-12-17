@@ -36,6 +36,11 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- 🌟[arXiv 2026.12.16](https://arxiv.org/abs/2612.26546), FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives, [code](https://github.com/ailab-pku/BadmintonLab-Motion)
+- [arXiv 2026.12.16](https://arxiv.org/abs/2612.26521), MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids
+- [arXiv 2026.12.16](https://arxiv.org/abs/2612.26246), HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction
+- [arXiv 2026.12.16](https://arxiv.org/abs/2612.26057), Extending Behavior Foundation Models for Interaction-Aware Humanoid Control
+- [arXiv 2026.12.15](https://arxiv.org/abs/2612.25410), EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations
 - [arXiv 2026.12.15](https://arxiv.org/abs/2612.23821), XRetarget: Cross-Robot Humanoid Motion Retargeting via Transfer of Link Orientations and Foot-Contact Timing
 - [arXiv 2026.12.15](https://arxiv.org/abs/2612.23701), Σ₀: From Human Interaction and Motion to Humanoid Loco-Manipulation
 - 🌟[arXiv 2026.12.15](https://arxiv.org/abs/2612.23596), Super Visual Mimic: Learning Perceptive Humanoid Control in Hours, [website](https://supervisualmimic.github.io/), [GitHub](https://github.com/SuperVisualMimic/SuperVisualMimic)
@@ -1218,6 +1223,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Sim-to-Real
+- [arXiv 2026.12.16](https://arxiv.org/abs/2612.25700), World-Model-Based System Identification and Adaptive Humanoid Control
 - [arXiv 2026.12.08](https://arxiv.org/abs/2612.12589), RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real
 - [arXiv 2026.12.08](https://arxiv.org/abs/2612.12289), AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing, [website](https://agentmimic.github.io/)
 - 🌟[arXiv 2026.12.02](https://arxiv.org/abs/2612.03747), What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid, [code](https://github.com/menloresearch/cyclotron)
@@ -1496,6 +1502,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 - [SIGGRAPH 2010](https://dl.acm.org/doi/abs/10.1145/1833349.1778770?casa_token=j3esx-hx0GAAAAAA:OvRU6YYrNo2ZP9IyXGVDryWJqHmvU-oVhnzog8RFKKySQJjganzaAmHff6CQ4a0qzfJZu-J6Buf4Ug), Spatial relationship preserving character motion adaptation
 ## Human Motion Analysis and Synthesis
+- [arXiv 2026.12.16](https://arxiv.org/abs/2612.25656), Comet: Growing Full-Body Motion from Egocentric Observations, [website](https://research.nvidia.com/labs/dair/comet/)
 - [arXiv 2026.12.14](https://arxiv.org/abs/2612.21790), SpeechForcing: Streaming Co-Speech Motion Generation for Humanoid Robots
 - [arXiv 2026.12.13](https://arxiv.org/abs/2612.20783), PocketTAKE: Directing Whole-Body Motion in the Palm of Your Hand, [website](https://colddflame.github.io/pockettakes/), [GitHub](https://github.com/ColddFlame/pockettakes)
 - [arXiv 2026.12.09](https://arxiv.org/abs/2612.15683), FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions, [website](https://nvidia-isaac.github.io/FORM-HOI/)
