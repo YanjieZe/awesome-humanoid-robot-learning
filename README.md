@@ -1401,6 +1401,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - arXiv 2024.12, **Genesis**: A Generative and Universal Physics Engine for Robotics and Beyond, [code](https://github.com/Genesis-Embodied-AI/Genesis) / [website](https://genesis-embodied-ai.github.io/)
 
 ## Physics-Based Character Animation
+- 🌟[arXiv 2026.12.16](https://arxiv.org/abs/2612.26671), PMM: Physicalizing the Motion Manifold through Supervised Tracking, [website](https://physicalizing.github.io/), [code](https://github.com/physicalizing/PMM)
 - [arXiv 2026.12.10](https://arxiv.org/abs/2612.17239), UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction, [website](https://yuxuan-xue.com/upmimic)
 - [arXiv 2026.12.09](https://arxiv.org/abs/2612.14127), SoLO: Single-lookahead Latent Humanoid cOntroller for Robust Trajectory Tracking, AAAI 2027, [website](https://yhc-1.github.io/SoLO/)
 - [arXiv 2026.12.01](https://arxiv.org/abs/2612.01350), Reinforcement Learning for Diverse Motion Tracking in Musculoskeletal Simulation with Biased Sampling
