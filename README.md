@@ -36,6 +36,8 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [Project release 2026.12.18](https://nvlabs.github.io/SuperSONIC/SuperSONIC_v0.pdf), SuperSONIC: Scaling and Unifying Perceptive Skills for Humanoid Loco-manipulation, [website](https://nvlabs.github.io/SuperSONIC/)
+- [arXiv 2026.12.17](https://arxiv.org/abs/2612.28589), ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement, [website](https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/)
 - 🌟[arXiv 2026.12.16](https://arxiv.org/abs/2612.26546), FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives, [code](https://github.com/ailab-pku/BadmintonLab-Motion)
 - [arXiv 2026.12.16](https://arxiv.org/abs/2612.26521), MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids
 - [arXiv 2026.12.16](https://arxiv.org/abs/2612.26246), HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction
@@ -877,6 +879,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Locomotion
+- [arXiv 2026.12.17](https://arxiv.org/abs/2612.29267), MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models, [website](https://mabptt.github.io)
 - [arXiv 2026.12.15](https://arxiv.org/abs/2612.24638), Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control
 - [arXiv 2026.12.15](https://arxiv.org/abs/2612.23809), Learning to Walk from CAD: PPO-Based Locomotion Control for the PaiByTwo Biped
 - [arXiv 2026.12.11](https://arxiv.org/abs/2612.19342), 3D Value Maps from Human Demonstrations for Learning Scene-Aware Humanoid Locomotion
@@ -1223,6 +1226,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Sim-to-Real
+- [arXiv 2026.12.17](https://arxiv.org/abs/2612.29055), URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes
 - [arXiv 2026.12.16](https://arxiv.org/abs/2612.25700), World-Model-Based System Identification and Adaptive Humanoid Control
 - [arXiv 2026.12.08](https://arxiv.org/abs/2612.12589), RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real
 - [arXiv 2026.12.08](https://arxiv.org/abs/2612.12289), AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing, [website](https://agentmimic.github.io/)
@@ -1503,6 +1507,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 - [SIGGRAPH 2010](https://dl.acm.org/doi/abs/10.1145/1833349.1778770?casa_token=j3esx-hx0GAAAAAA:OvRU6YYrNo2ZP9IyXGVDryWJqHmvU-oVhnzog8RFKKySQJjganzaAmHff6CQ4a0qzfJZu-J6Buf4Ug), Spatial relationship preserving character motion adaptation
 ## Human Motion Analysis and Synthesis
+- 🌟[arXiv 2026.12.17](https://arxiv.org/abs/2612.28923), MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers, [website](https://motifdataset.github.io/)
 - [arXiv 2026.12.16](https://arxiv.org/abs/2612.25656), Comet: Growing Full-Body Motion from Egocentric Observations, [website](https://research.nvidia.com/labs/dair/comet/)
 - [arXiv 2026.12.14](https://arxiv.org/abs/2612.21790), SpeechForcing: Streaming Co-Speech Motion Generation for Humanoid Robots
 - [arXiv 2026.12.13](https://arxiv.org/abs/2612.20783), PocketTAKE: Directing Whole-Body Motion in the Palm of Your Hand, [website](https://colddflame.github.io/pockettakes/), [GitHub](https://github.com/ColddFlame/pockettakes)
