@@ -36,7 +36,19 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12.20](https://arxiv.org/abs/2612.32859), Density-Aware Policy Adaptation for Reference-Guided Whole-Body Loco-Manipulation
+- [arXiv 2026.12.20](https://arxiv.org/abs/2612.32725), WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control, [website](https://wbc-agent.github.io/)
+- [arXiv 2026.12.19](https://arxiv.org/abs/2612.32191), PACEM: A Policy-Aware Coverage Expansion Method for Iterative Self-Augmentation of Humanoid Motion Libraries
+- [arXiv 2026.12.19](https://arxiv.org/abs/2612.32134), CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors
+- [arXiv 2026.12.19](https://arxiv.org/abs/2612.31783), When Does a Spare Arm Steady the Torso? Reach-Dependent Counterbalancing on a Full-Size Humanoid with Learned Locomotion Policies
 - [Project release 2026.12.18](https://nvlabs.github.io/SuperSONIC/SuperSONIC_v0.pdf), SuperSONIC: Scaling and Unifying Perceptive Skills for Humanoid Loco-manipulation, [website](https://nvlabs.github.io/SuperSONIC/)
+- [arXiv 2026.12.18](https://arxiv.org/abs/2612.31359), Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis
+- [arXiv 2026.12.18](https://arxiv.org/abs/2612.30814), Equipment-Aware Whole-Body Learning for Humanoid Maneuvering of Nonholonomic Wheeled Equipment
+- [arXiv 2026.12.18](https://arxiv.org/abs/2612.30626), PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose, [website](https://jkyovo.github.io/PhyRes)
+- [arXiv 2026.12.18](https://arxiv.org/abs/2612.30428), Predictive Auxiliary Objective for Payload-Adaptive Multi-Motion Humanoid Balancing, [website](https://macstepien.github.io/PAO/)
+- [arXiv 2026.12.18](https://arxiv.org/abs/2612.30257), STANCE: Contact-Routed World Models for Differentiable Humanoid Control
+- [arXiv 2026.12.18](https://arxiv.org/abs/2612.29980), InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation
+- [arXiv 2026.12.17](https://arxiv.org/abs/2612.29497), Targeted Reinforcement Learning via Agentic Programmatic Exploration
 - [arXiv 2026.12.17](https://arxiv.org/abs/2612.28589), ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement, [website](https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/)
 - 🌟[arXiv 2026.12.16](https://arxiv.org/abs/2612.26546), FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives, [code](https://github.com/ailab-pku/BadmintonLab-Motion)
 - [arXiv 2026.12.16](https://arxiv.org/abs/2612.26521), MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids
@@ -809,6 +821,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [1999](https://www.cell.com/trends/cognitive-sciences/abstract/S1364-6613(99)01327-3), Is imitation learning the route to humanoid robots?
 
 ## Teleoperation
+- [arXiv 2026.12.19](https://arxiv.org/abs/2612.32280), MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning
 - [arXiv 2026.12.14](https://arxiv.org/abs/2612.21978), SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection
 - [arXiv 2026.12.14](https://arxiv.org/abs/2612.21807), PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs
 - [arXiv 2026.12.11](https://arxiv.org/abs/2612.19352), MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spaces
@@ -1143,6 +1156,8 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [2024.10](https://openreview.net/forum?id=wH7Wv0nAm8), Bi-Level Motion Imitation for Humanoid Robots, [website](https://sites.google.com/view/bmi-corl2024)
 
 ## Navigation
+- [arXiv 2026.12.18](https://arxiv.org/abs/2612.31680), Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation
+- 🌟[arXiv 2026.12.18](https://arxiv.org/abs/2612.31531), What goals are ahead? Kerl: Kernel Mean Embedding to scale RL, [website](https://simple-robotics.github.io/publications/kerl/), [code](https://github.com/Simple-Robotics/kerl)
 - [arXiv 2026.12.14](https://arxiv.org/abs/2612.21739), STREAM-Nav: Two-Stage Route-Guided Generation of Whole-Body Motion for Humanoid Navigation in Dynamic Crowds, [website](https://tianyuzhang503.github.io/STREAM-Nav/)
 - [arXiv 2026.12.13](https://arxiv.org/abs/2612.20769), Learning Contact-Guided Blind Navigation for Humanoid Robots
 - [arXiv 2026.12.11](https://arxiv.org/abs/2612.18229), RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation
@@ -1226,6 +1241,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Sim-to-Real
+- [arXiv 2026.12.17](https://arxiv.org/abs/2612.29589), ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation
 - [arXiv 2026.12.17](https://arxiv.org/abs/2612.29055), URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes
 - [arXiv 2026.12.16](https://arxiv.org/abs/2612.25700), World-Model-Based System Identification and Adaptive Humanoid Control
 - [arXiv 2026.12.08](https://arxiv.org/abs/2612.12589), RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real
