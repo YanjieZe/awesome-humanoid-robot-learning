@@ -36,6 +36,8 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- 🌟[arXiv 2026.12.23](https://arxiv.org/abs/2612.39768), MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula, [code](https://github.com/wangyenjen/MimicNow), [website](https://mimicnow.github.io/)
+- [arXiv 2026.12.23](https://arxiv.org/abs/2612.39159), LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control
 - [arXiv 2026.12.22](https://arxiv.org/abs/2612.37691), Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video, [website](https://hojjunekim.github.io/kit)
 - [arXiv 2026.12.22](https://arxiv.org/abs/2612.36166), MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs, [website](https://dscho1234.github.io/MemSeek/)
 - 🌟[arXiv 2026.12.22](https://arxiv.org/abs/2612.36163), HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own, [code](https://github.com/Stanford-TML/homebody)
@@ -908,6 +910,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Locomotion
+- [arXiv 2026.12.23](https://arxiv.org/abs/2612.39146), Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives, [website](https://tohoku-neurobotics.github.io/aimp)
 - [arXiv 2026.12.17](https://arxiv.org/abs/2612.29267), MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models, [website](https://mabptt.github.io)
 - [arXiv 2026.12.15](https://arxiv.org/abs/2612.24638), Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control
 - [arXiv 2026.12.15](https://arxiv.org/abs/2612.23809), Learning to Walk from CAD: PPO-Based Locomotion Control for the PaiByTwo Biped
@@ -1227,6 +1230,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - arXiv 2025.07, LOVON: Legged Open-Vocabulary Object Navigator, [website](https://daojiepeng.github.io/LOVON/)
 
 ## State Estimation
+- [arXiv 2026.12.23](https://arxiv.org/abs/2612.38820), Fine-Tuning World Models Without Losing Their Sense of External Forces
 - [arXiv 2026.12.15](https://arxiv.org/abs/2612.23708), PRED: Proprioception-Aware Event-Stream Decomposition for Independently Moving Objects Segmentation and Forecasting on Humanoids
 - [arXiv 2026.12.11](https://arxiv.org/abs/2612.18951), PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints
 - [arXiv 2026.12.08](https://arxiv.org/abs/2612.13376), A Non-Visual, Ego-Centric Predictive World Model for RoboCup Soccer Games
@@ -1257,6 +1261,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Sim-to-Real
+- 🌟[arXiv 2026.12.23](https://arxiv.org/abs/2612.38709), ReTone: Adapting Joint Impedance Beneath Frozen Humanoid Motion Trackers, [website](https://sorenshi.github.io/retone-project-page/), [code](https://github.com/SorenShi/retone)
 - [arXiv 2026.12.20](https://arxiv.org/abs/2612.33252), Certified Exciting Trajectories to Identify the Limbs of a Full-Size Humanoid for Sim-to-Real Imitation, [website](https://gepetto.github.io/robot-motion/certified-sysid/)
 - [arXiv 2026.12.17](https://arxiv.org/abs/2612.29589), ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation
 - [arXiv 2026.12.17](https://arxiv.org/abs/2612.29055), URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes
@@ -1441,6 +1446,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - arXiv 2024.12, **Genesis**: A Generative and Universal Physics Engine for Robotics and Beyond, [code](https://github.com/Genesis-Embodied-AI/Genesis) / [website](https://genesis-embodied-ai.github.io/)
 
 ## Physics-Based Character Animation
+- 🌟[arXiv 2026.12.22](https://arxiv.org/abs/2612.37736), Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction, [website](https://www.lix.polytechnique.fr/vista/projects/2026_closeencounters_courant/), [code](https://github.com/robincourant/close-encounters)
 - 🌟[arXiv 2026.12.16](https://arxiv.org/abs/2612.26671), PMM: Physicalizing the Motion Manifold through Supervised Tracking, [website](https://physicalizing.github.io/), [code](https://github.com/physicalizing/PMM)
 - [arXiv 2026.12.10](https://arxiv.org/abs/2612.17239), UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction, [website](https://yuxuan-xue.com/upmimic)
 - [arXiv 2026.12.09](https://arxiv.org/abs/2612.14127), SoLO: Single-lookahead Latent Humanoid cOntroller for Robust Trajectory Tracking, AAAI 2027, [website](https://yhc-1.github.io/SoLO/)
@@ -1543,6 +1549,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 - [SIGGRAPH 2010](https://dl.acm.org/doi/abs/10.1145/1833349.1778770?casa_token=j3esx-hx0GAAAAAA:OvRU6YYrNo2ZP9IyXGVDryWJqHmvU-oVhnzog8RFKKySQJjganzaAmHff6CQ4a0qzfJZu-J6Buf4Ug), Spatial relationship preserving character motion adaptation
 ## Human Motion Analysis and Synthesis
+- [arXiv 2026.12.23](https://arxiv.org/abs/2612.38400), AnticipSteer: Closed-Loop Anticipatory Steering of Motion Diffusion in Real Crowds
 - [arXiv 2026.12.21](https://arxiv.org/abs/2612.34237), Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction
 - 🌟[arXiv 2026.12.20](https://arxiv.org/abs/2612.33213), Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion, [website](https://movens-live.github.io/), [GitHub](https://github.com/yediong/Movens-Live)
 - 🌟[arXiv 2026.12.17](https://arxiv.org/abs/2612.28923), MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers, [website](https://motifdataset.github.io/)
