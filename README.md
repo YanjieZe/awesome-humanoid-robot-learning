@@ -36,6 +36,11 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12.24](https://arxiv.org/abs/2612.41247), PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction
+- 🌟[arXiv 2026.12.24](https://arxiv.org/abs/2612.41243), YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations, [website](https://forgeai-robotics.github.io/YanLing/), [code](https://github.com/ForgeAI-Robotics/YanLing)
+- [arXiv 2026.12.24](https://arxiv.org/abs/2612.40758), Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning
+- [arXiv 2026.12.24](https://arxiv.org/abs/2612.40660), SteerWBC: Precise and Steerable Whole-Body Control for Humanoids
+- 🌟[arXiv 2026.12.23](https://arxiv.org/abs/2612.39819), SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller, [website](https://rcl-robotics.github.io/ssparc-project/), [code](https://github.com/RCL-Robotics/SSPARC_Pub)
 - 🌟[arXiv 2026.12.23](https://arxiv.org/abs/2612.39768), MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula, [code](https://github.com/wangyenjen/MimicNow), [website](https://mimicnow.github.io/)
 - [arXiv 2026.12.23](https://arxiv.org/abs/2612.39159), LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control
 - [arXiv 2026.12.22](https://arxiv.org/abs/2612.37691), Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video, [website](https://hojjunekim.github.io/kit)
@@ -1370,6 +1375,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [TRO 2017](https://ieeexplore.ieee.org/document/7827048), Proprioceptive actuator design in the MIT Cheetah: Impact mitigation and high‑bandwidth physical interaction for dynamic legged robots
 
 ## Simulation Benchmark
+- [arXiv 2026.12.24](https://arxiv.org/abs/2612.41209), AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation, [website](https://engineai-robotics.github.io/Awaken/)
 - [arXiv 2026.12.22](https://arxiv.org/abs/2612.37604), Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
 - [arXiv 2026.12.22](https://arxiv.org/abs/2612.36576), CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation
 - [arXiv 2026.12.12](https://arxiv.org/abs/2612.19531), Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands, [website](https://current-robotics.com/currentdojo)
