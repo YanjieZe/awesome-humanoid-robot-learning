@@ -36,6 +36,9 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.46645), OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree, AAAI 2027
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.46631), ECoRetarget: Edge-based Coordinated Retargeting via Receding Horizon Optimization
+- [arXiv 2026.12.28](https://arxiv.org/abs/2612.45543), FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL, [website](https://flashmimic.github.io)
 - [arXiv 2026.12.28](https://arxiv.org/abs/2612.45358), MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes, [website](https://mimicduo.github.io/)
 - [arXiv 2026.12.28](https://arxiv.org/abs/2612.44790), HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation
 - [arXiv 2026.12.28](https://arxiv.org/abs/2612.44425), Hi-AM: Efficient World-Action Modeling for Humanoid Loco-Manipulation
@@ -1392,6 +1395,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [TRO 2017](https://ieeexplore.ieee.org/document/7827048), Proprioceptive actuator design in the MIT Cheetah: Impact mitigation and high‑bandwidth physical interaction for dynamic legged robots
 
 ## Simulation Benchmark
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.46197), Do Humanoid Motion Trackers Execute the Flights They Are Asked For? A Flight-Event Audit
 - [arXiv 2026.12.28](https://arxiv.org/abs/2612.44088), BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence, [website](http://behavior-humanoid.stanford.edu)
 - [arXiv 2026.12.24](https://arxiv.org/abs/2612.41209), AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation, [website](https://engineai-robotics.github.io/Awaken/)
 - [arXiv 2026.12.22](https://arxiv.org/abs/2612.37604), Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning
