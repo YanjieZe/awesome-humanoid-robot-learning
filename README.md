@@ -36,6 +36,11 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12.30](https://arxiv.org/abs/2612.49157), AnthroVLA: Towards Human-Like Whole-Body Intelligence, [website](https://galaxygeneralrobotics.github.io/anthrovla)
+- 🌟[arXiv 2026.12.30](https://arxiv.org/abs/2612.49114), QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning, [website](https://thomasbi.me/qmimic), [code](https://github.com/thomasbi1/qmimic)
+- [arXiv 2026.12.30](https://arxiv.org/abs/2612.47680), Arm2Body: Cross-Morphology Whole-Body Motion Retargeting from Robot Arm Demonstrations
+- [arXiv 2026.12.30](https://arxiv.org/abs/2612.47654), Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation
+- [arXiv 2026.12.29](https://arxiv.org/abs/2612.47406), One Trajectory, Whole-Body Control
 - [arXiv 2026.12.29](https://arxiv.org/abs/2612.46645), OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree, AAAI 2027
 - [arXiv 2026.12.29](https://arxiv.org/abs/2612.46631), ECoRetarget: Edge-based Coordinated Retargeting via Receding Horizon Optimization
 - [arXiv 2026.12.28](https://arxiv.org/abs/2612.45543), FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL, [website](https://flashmimic.github.io)
@@ -1197,6 +1202,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [2024.10](https://openreview.net/forum?id=wH7Wv0nAm8), Bi-Level Motion Imitation for Humanoid Robots, [website](https://sites.google.com/view/bmi-corl2024)
 
 ## Navigation
+- [arXiv 2026.12.30](https://arxiv.org/abs/2612.49133), Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation, [website](https://Liwei-Zhu.github.io/A2G), [code](https://github.com/Liwei-Zhu/A2G)
 - [arXiv 2026.12.28](https://arxiv.org/abs/2612.44446), Learning Decision-Aware Forward Dynamics with Path-Conditioned Risk for Humanoid Navigation, [website](https://humanoid-fdm.github.io/), [GitHub](https://github.com/humanoid-fdm/humanoid-fdm)
 - [arXiv 2026.12.18](https://arxiv.org/abs/2612.31680), Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation
 - 🌟[arXiv 2026.12.18](https://arxiv.org/abs/2612.31531), What goals are ahead? Kerl: Kernel Mean Embedding to scale RL, [website](https://simple-robotics.github.io/publications/kerl/), [code](https://github.com/Simple-Robotics/kerl)
@@ -1395,6 +1401,7 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [TRO 2017](https://ieeexplore.ieee.org/document/7827048), Proprioceptive actuator design in the MIT Cheetah: Impact mitigation and high‑bandwidth physical interaction for dynamic legged robots
 
 ## Simulation Benchmark
+- 🌟[arXiv 2026.12.30](https://arxiv.org/abs/2612.47947), OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers, [website](https://fortuneailab.com/blog/openmotion), [code](https://github.com/Philip-Niu/OpenMotion)
 - [arXiv 2026.12.29](https://arxiv.org/abs/2612.46197), Do Humanoid Motion Trackers Execute the Flights They Are Asked For? A Flight-Event Audit
 - [arXiv 2026.12.28](https://arxiv.org/abs/2612.44088), BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence, [website](http://behavior-humanoid.stanford.edu)
 - [arXiv 2026.12.24](https://arxiv.org/abs/2612.41209), AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation, [website](https://engineai-robotics.github.io/Awaken/)
