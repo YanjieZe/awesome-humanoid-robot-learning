@@ -36,6 +36,8 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 ---
 
 ## Loco-Manipulation and Whole-Body-Control
+- [arXiv 2026.12.31](https://arxiv.org/abs/2612.51062), CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation
+- [arXiv 2026.12.31](https://arxiv.org/abs/2612.50021), StickRUA: From Mind to Humanoid Motion with Stick Figures, [website](https://stickrua.github.io)
 - [arXiv 2026.12.30](https://arxiv.org/abs/2612.49157), AnthroVLA: Towards Human-Like Whole-Body Intelligence, [website](https://galaxygeneralrobotics.github.io/anthrovla)
 - 🌟[arXiv 2026.12.30](https://arxiv.org/abs/2612.49114), QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning, [website](https://thomasbi.me/qmimic), [code](https://github.com/thomasbi1/qmimic)
 - [arXiv 2026.12.30](https://arxiv.org/abs/2612.47680), Arm2Body: Cross-Morphology Whole-Body Motion Retargeting from Robot Arm Demonstrations
@@ -734,6 +736,9 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [2024.08](https://la.disneyresearch.com/publication/vmp-versatile-motion-priors-for-robustly-tracking-motion-on-physical-characters/), VMP: Versatile Motion Priors for Robustly Tracking Motion on Physical Characters, [website](https://la.disneyresearch.com/publication/vmp-versatile-motion-priors-for-robustly-tracking-motion-on-physical-characters/)
 - [2024.07](https://la.disneyresearch.com/publication/robot-motion-diffusion-model-motion-generation-for-robotic-characters/), Robot Motion Diffusion Model: Motion Generation for Robotic Characters,
 ## Manipulation
+- 🌟[arXiv 2026.12.31](https://arxiv.org/abs/2612.50477), Where to Touch to Grasp a Partially Occluded Part: Touching Where the Grasp Success Probability Rises Most, [code](https://github.com/Nishina-N/Physics-Informed-Touch-Selection)
+- [arXiv 2026.12.31](https://arxiv.org/abs/2612.50263), ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies
+- [arXiv 2026.12.31](https://arxiv.org/abs/2612.50029), OccluAfford: Structure-Aware Affordance Learning for Deformable Object Manipulation under Self-Occlusion, [website](https://occluafford.github.io)
 - [arXiv 2026.12.28](https://arxiv.org/abs/2612.44350), XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation
 - [arXiv 2026.12.26](https://arxiv.org/abs/2612.42549), Bringing π₀.₅ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation
 - [arXiv 2026.12.21](https://arxiv.org/abs/2612.35284), Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration
@@ -934,6 +939,9 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 
 
 ## Locomotion
+- [arXiv 2026.12.31](https://arxiv.org/abs/2612.50214), Beyond Task Routing: Conditional Feasible Motion Families for Humanoid Locomotion
+- [arXiv 2026.12.31](https://arxiv.org/abs/2612.50194), EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers
+- [arXiv 2026.12.31](https://arxiv.org/abs/2612.49972), DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions, [website](https://dots-humanoid.pages.dev)
 - [arXiv 2026.12.28](https://arxiv.org/abs/2612.45000), Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion, [website](https://biham2027.github.io/)
 - [arXiv 2026.12.28](https://arxiv.org/abs/2612.44993), PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition, [website](https://yoontaecho.github.io/pact)
 - [arXiv 2026.12.25](https://arxiv.org/abs/2612.41686), Swinging Like Tarzan: Learning Coordinated Continuous Bar-Skipping Brachiation for Humanoids
@@ -1401,6 +1409,9 @@ Feel free to pull a request for new papers/codes about humanoid robot learning.
 - [TRO 2017](https://ieeexplore.ieee.org/document/7827048), Proprioceptive actuator design in the MIT Cheetah: Impact mitigation and high‑bandwidth physical interaction for dynamic legged robots
 
 ## Simulation Benchmark
+- [arXiv 2026.12.31](https://arxiv.org/abs/2612.51061), Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms, [website](https://www.cs.toronto.edu/~lunjun/evolving-physics-simulators)
+- [arXiv 2026.12.31](https://arxiv.org/abs/2612.50642), SafeRuna: A Benchmark for Safe Robot Motion Execution under Dynamic Human Intrusions
+- [arXiv 2026.12.31](https://arxiv.org/abs/2612.50307), Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots
 - 🌟[arXiv 2026.12.30](https://arxiv.org/abs/2612.47947), OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers, [website](https://fortuneailab.com/blog/openmotion), [code](https://github.com/Philip-Niu/OpenMotion)
 - [arXiv 2026.12.29](https://arxiv.org/abs/2612.46197), Do Humanoid Motion Trackers Execute the Flights They Are Asked For? A Flight-Event Audit
 - [arXiv 2026.12.28](https://arxiv.org/abs/2612.44088), BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence, [website](http://behavior-humanoid.stanford.edu)
